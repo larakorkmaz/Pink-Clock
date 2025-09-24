@@ -8,7 +8,7 @@ Features a digital clock, stopwatch, alarm, and countdown timer with a pink them
 ## ✨ Features
 - **Digital Clock** with 12h/24h toggle  
 - **Stopwatch** (Start / Stop / Reset)  
-- **Alarm** with popup + sound (choose your own `alarm.wav`)  
+- **Alarm** with popup + sound 
 - **Countdown Timer** with popup + sound  
 - **Pink styled UI** 🎀  
 
