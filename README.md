@@ -14,11 +14,6 @@ Features a digital clock, stopwatch, alarm, and countdown timer with a pink them
 
 ---
 
-## 🖼 Screenshot
-*(You can add a screenshot here later)*
-
----
-
 ## 📦 Requirements
 - Python 3.10+  
 - Tkinter (comes with Python)  
