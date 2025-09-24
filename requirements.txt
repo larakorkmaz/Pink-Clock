@@ -1,0 +1,5 @@
+# Pink Clock does not require extra libraries to run.
+# Tkinter is included with Python by default.
+
+# Only needed if you want to build the app as an .exe file:
+pyinstaller>=6
